@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/theressia102/Main/refs/heads/main/theres-duping.lua.txt"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/theressia102/Main/refs/heads/main/theres_duping-Script.lua.txt"))()
