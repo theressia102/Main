@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/theressia102/Main/refs/heads/main/Theres-Dupe_FULLY-FIXED.lua.txt"))()
+loadstring(game:HttpGet("https://star-scripts.com/api/run/-JhAzezNwAiP5Ivk4Xvw5MwBjJw1bTCn"))()
